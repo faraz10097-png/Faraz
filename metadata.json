@@ -1,0 +1,7 @@
+{
+  "name": "ATM Machine Interface",
+  "description": "A modern, visually appealing, and functional simulation of an Automated Teller Machine (ATM) interface built with React and Tailwind CSS. Users can check their balance, withdraw, and deposit funds.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
